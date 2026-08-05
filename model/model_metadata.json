@@ -1,0 +1,59 @@
+{
+  "best_model": "Random Forest",
+  "metrics": {
+    "Random Forest": {
+      "accuracy": 0.6360544217687075,
+      "precision": 0.6305732484076433,
+      "recall": 0.668918918918919,
+      "f1": 0.6491803278688525,
+      "roc_auc": 0.6675305442428731,
+      "confusion_matrix": [
+        [
+          88,
+          58
+        ],
+        [
+          49,
+          99
+        ]
+      ],
+      "feature_importances": {
+        "Age": 0.048782379858048903,
+        "BusinessTravel": 0.014876262967862595,
+        "DailyRate": 0.06112568369784332,
+        "Department": 0.0152179019545663,
+        "DistanceFromHome": 0.04760337140647907,
+        "Education": 0.02398495625444329,
+        "EducationField": 0.02482548819677556,
+        "EmployeeCount": 0.0,
+        "EmployeeNumber": 0.060120862268528044,
+        "EnvironmentSatisfaction": 0.020995651494532877,
+        "Gender": 0.00898083288453165,
+        "HourlyRate": 0.053727213155976346,
+        "JobInvolvement": 0.018855686304269356,
+        "JobLevel": 0.02644070988428972,
+        "JobRole": 0.03278134690175456,
+        "JobSatisfaction": 0.032720214200802546,
+        "MaritalStatus": 0.015370021202669224,
+        "MonthlyIncome": 0.061235185354091524,
+        "MonthlyRate": 0.05825145336943675,
+        "NumCompaniesWorked": 0.032030632277360874,
+        "Over18": 0.0,
+        "OverTime": 0.04172322234228349,
+        "PercentSalaryHike": 0.04066236404539733,
+        "PerformanceRating": 0.008039245364841211,
+        "RelationshipSatisfaction": 0.02096957626744105,
+        "StandardHours": 0.0,
+        "StockOptionLevel": 0.02463524432784823,
+        "TotalWorkingYears": 0.046380117961495305,
+        "TrainingTimesLastYear": 0.027532039297799512,
+        "WorkLifeBalance": 0.031078276665051544,
+        "YearsAtCompany": 0.03463002711235613,
+        "YearsInCurrentRole": 0.020357054541212515,
+        "YearsSinceLastPromotion": 0.02202123512824045,
+        "YearsWithCurrManager": 0.02404574331177075
+      }
+    }
+  },
+  "trained_at": "2026-08-05T14:58:16.290327"
+}
